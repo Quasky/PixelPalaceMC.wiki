@@ -38,6 +38,13 @@ In this example, you can buy 5 stone for 10g or sell 5 stone for 5g.
 
 ![image](https://github.com/Quasky/PixelPalaceMC/assets/6414280/3c941ffa-fd83-4036-bd5f-ae28055852ee)
 
+## Paying Players
+You can pay players for things manually by using the chat command "/pay <player> <amount>"
+
+## Balance
+You can view your current balance by using the command "/bal"  
+You can even view the balances of the top players by using "/baltop"
+
 
 ___
 
@@ -51,10 +58,14 @@ To found a Kingdom, you'll need to place a "Monument" as the centerpiece of your
 You can place a monument by entering a chat command "/k kingdom create Pillar <name>"
 (Note; The name can not have spaces)
 
+When you found a Kingdom, it'll claim a 3x3 chunk around you.
+
 ## Founding more Towns
 This costs 150gil  
 To found another Town in your kingdom, run the chat command "/k settle <name>"  
 Your town will take on the same monument as your capital, so make sure there is plenty of space!
+
+When you found a new town, it'll claim a 3x3 chunk around you.
 
 
 ## Kingdom Management
@@ -63,6 +74,8 @@ You change settings of your kingdom by entering a chat command "/k kingdom"
 ## Town Management
 You change settings of your kingdom by entering a chat command "/k town"
 
-
+## Claims
+You can claim additional territory by using "/k claim" or "/k claim radius <# of chunks>"
+This costs 10gil per chunk.
 
 ###
