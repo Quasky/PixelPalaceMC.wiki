@@ -56,6 +56,10 @@ You'll be assigned to the "Barbarian" faction upon joining the server. You can j
 You must travel away from existing kingdoms/towns before you can found your own.  
 Creating your own Kingdom will prevent people from breaking/placing blocks, or opening your chests/inventories.  
 
+***All Kingdoms are created by default as "Peaceful" meaning Barbarians/Kingdoms can not break blocks.***  
+If you'd like your kingdom to be attacked, Reach out to Quasky and he'll enable that ability for you.
+
+
 ## Founding a Kingdom
 This costs 100gil  
 To found a Kingdom, you'll need to place a "Monument" as the centerpiece of your Kingdom. This monument takes up an entire chunk (16x16) (Make sure it's a flat+empty space!).  
@@ -84,8 +88,9 @@ Promoting players to Knights, Setting up plots for players, etc.
 ## Town Management
 You change settings of your kingdom by entering a chat command "/k town"
 
-### Playing as a Barbarian/Nomand
+
+# Playing as a Barbarian/Nomad
 ## Barbarian Camps
 If you do not wish to join a town, you can live your life as a Barbarian. Placing a bed will protect containers within a 3x3 chunk around the bed.  
 (This does ***NOT*** protect blocks, only containers.)
-If your bed is broken, the protection ends.
+If your bed is broken (by anyone), the protection ends.
