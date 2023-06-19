@@ -1,4 +1,4 @@
-PixelPalaceMC is a server run for [REDACTED] for use by the community to enjoy and hang out playing Minecraft.
+# PixelPalaceMC is a server run for [REDACTED] for use by the community to enjoy and hang out playing Minecraft.
 
 
 ### Minecraft Version: 1.20.1
