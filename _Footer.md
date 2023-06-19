@@ -4,16 +4,17 @@
 ### Minecraft Version: 1.20.1
 ### Server IP: [REDACTED]
 
-___
-
 # Starting Out
 When joining the server, you'll arrive in the Spawn Santuary Zone, this is a non-PvP zone that'll act as a safe haven for starting out.
 Breaking and placing blocks are forbidden in this zone.
 
-## Economy
+___
+
+
+# Economy
 You'll start with 100 gil upon joining the server, this will be enough to found your own kingdom, or buy plots/space in an existing Town.
 
-### Shops
+## Shops
 You can create shops to buy/sell items to other players.  
 Place a chest, then place a sign on the chest, or next so it (in any direction).
 
@@ -38,10 +39,19 @@ In this example, you can buy 5 stone for 10g or sell 5 stone for 5g.
 ![image](https://github.com/Quasky/PixelPalaceMC/assets/6414280/3c941ffa-fd83-4036-bd5f-ae28055852ee)
 
 
+___
 
-## Kingdom System
+# Kingdom System
 You'll be assigned to the "Barbarian" faction upon joining the server. You can join a Kingdom, or create your own at any time.
 You must travel away from existing kingdoms/towns before you can found your own.
+
+## Founding a Kingdom
+This costs 100gil  
+To found a Kingdom, you'll need to place a "Monument". This monument takes up an entire chunk (16x16).
+You can place a monument by entering a chat command "/k kingdom create Pillar <name>"
+(Note; The name can not have spaces)
+
+
 
 
 ###
