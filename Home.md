@@ -2,8 +2,8 @@
 This is a server run for [REDACTED] for use by the community to enjoy and hang out playing Minecraft.
 
 
-### Minecraft Version: 1.20.1
-### Server IP: [REDACTED]
+# Minecraft Version: 1.20.1
+# Server IP: [REDACTED]
 
 # Starting Out
 When joining the server, you'll arrive in the Spawn Santuary Zone, this is a non-PvP zone that'll act as a safe haven for starting out.
