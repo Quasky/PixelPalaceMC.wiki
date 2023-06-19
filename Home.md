@@ -32,6 +32,9 @@ Think of it in terms of the customer, they are buying the item for B and selling
 
 
 You can also make shops to only sell, or only buy.  
+B $  
+or  
+$ S  
 
 
 In this example, you can buy 5 stone for 10g or sell 5 stone for 5g.
@@ -69,7 +72,8 @@ When you found a new town, it'll claim a 3x3 chunk around you.
 
 
 ## Kingdom Management
-You change settings of your kingdom by entering a chat command "/k kingdom"
+You change settings of your kingdom by entering a chat command "/k kingdom"  
+Promoting players to Knights, Setting up plots for players, etc.
 
 ## Town Management
 You change settings of your kingdom by entering a chat command "/k town"
@@ -77,5 +81,3 @@ You change settings of your kingdom by entering a chat command "/k town"
 ## Claims
 You can claim additional territory by using "/k claim" or "/k claim radius <# of chunks>"
 This costs 10gil per chunk.
-
-###
