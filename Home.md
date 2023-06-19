@@ -51,6 +51,11 @@ To found a Kingdom, you'll need to place a "Monument". This monument takes up an
 You can place a monument by entering a chat command "/k kingdom create Pillar <name>"
 (Note; The name can not have spaces)
 
+## Kingdom Management
+You change settings of your kingdom by entering a chat command "/k kingdom"
+
+## Town Management
+You change settings of your kingdom by entering a chat command "/k town"
 
 
 
