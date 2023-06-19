@@ -47,9 +47,15 @@ You must travel away from existing kingdoms/towns before you can found your own.
 
 ## Founding a Kingdom
 This costs 100gil  
-To found a Kingdom, you'll need to place a "Monument". This monument takes up an entire chunk (16x16).
+To found a Kingdom, you'll need to place a "Monument" as the centerpiece of your Kingdom. This monument takes up an entire chunk (16x16) (Make sure it's a flat+empty space!).
 You can place a monument by entering a chat command "/k kingdom create Pillar <name>"
 (Note; The name can not have spaces)
+
+## Founding more Towns
+This costs 150gil  
+To found another Town in your kingdom, run the chat command "/k settle <name>"  
+Your town will take on the same monument as your capital, so make sure there is plenty of space!
+
 
 ## Kingdom Management
 You change settings of your kingdom by entering a chat command "/k kingdom"
