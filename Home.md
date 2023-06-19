@@ -53,23 +53,29 @@ ___
 
 # Kingdom System
 You'll be assigned to the "Barbarian" faction upon joining the server. You can join a Kingdom, or create your own at any time.
-You must travel away from existing kingdoms/towns before you can found your own.
+You must travel away from existing kingdoms/towns before you can found your own.  
+Creating your own Kingdom will prevent people from breaking/placing blocks, or opening your chests/inventories.  
 
 ## Founding a Kingdom
 This costs 100gil  
-To found a Kingdom, you'll need to place a "Monument" as the centerpiece of your Kingdom. This monument takes up an entire chunk (16x16) (Make sure it's a flat+empty space!).
-You can place a monument by entering a chat command "/k kingdom create Pillar <name>"
-(Note; The name can not have spaces)
+To found a Kingdom, you'll need to place a "Monument" as the centerpiece of your Kingdom. This monument takes up an entire chunk (16x16) (Make sure it's a flat+empty space!).  
+You can place a monument by entering a chat command "/k kingdom create Pillar \<name>"  
+(Note; The name can not have spaces)  
+This will create your "Capital" town.  
+![image](https://github.com/Quasky/PixelPalaceMC/assets/6414280/a6b4b2c6-3b6c-4d67-aed9-53f6775648a3)
 
 When you found a Kingdom, it'll claim a 3x3 chunk around you.
 
 ## Founding more Towns
 This costs 150gil  
-To found another Town in your kingdom, run the chat command "/k settle <name>"  
+To found another Town in your kingdom, run the chat command "/k settle \<name>"  
 Your town will take on the same monument as your capital, so make sure there is plenty of space!
 
 When you found a new town, it'll claim a 3x3 chunk around you.
 
+## Claims
+You can claim additional territory by using "/k claim" or "/k claim radius \<# of chunks>"
+This costs 10gil per chunk.
 
 ## Kingdom Management
 You change settings of your kingdom by entering a chat command "/k kingdom"  
@@ -78,6 +84,8 @@ Promoting players to Knights, Setting up plots for players, etc.
 ## Town Management
 You change settings of your kingdom by entering a chat command "/k town"
 
-## Claims
-You can claim additional territory by using "/k claim" or "/k claim radius <# of chunks>"
-This costs 10gil per chunk.
+### Playing as a Barbarian/Nomand
+## Barbarian Camps
+If you do not wish to join a town, you can live your life as a Barbarian. Placing a bed will protect containers within a 3x3 chunk around the bed.  
+(This does ***NOT*** protect blocks, only containers.)
+If your bed is broken, the protection ends.
