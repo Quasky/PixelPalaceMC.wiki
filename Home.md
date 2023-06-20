@@ -66,6 +66,9 @@ To found a Kingdom, you'll need to place a "Monument" as the centerpiece of your
 You can place a monument by entering a chat command "/k kingdom create Pillar \<name>"  
 (Note; The name can not have spaces)  
 This will create your "Capital" town.  
+You will be unable to build/break in the "Monument" chunk, this is intended to be a centerpiece.
+
+
 ![image](https://github.com/Quasky/PixelPalaceMC/assets/6414280/a6b4b2c6-3b6c-4d67-aed9-53f6775648a3)
 
 When you found a Kingdom, it'll claim a 3x3 chunk around you.
