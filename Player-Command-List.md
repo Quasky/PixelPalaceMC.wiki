@@ -14,10 +14,10 @@
 /mail
 - For sending mail to players
 
-/msg
+/msg \<player>
 - Private messages between players
 
-/pay
+/pay \<player>
 - Pay other players
 
 /ping
